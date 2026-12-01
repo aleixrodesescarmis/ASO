@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory=$false)]
-    [string]$fitxer = (Join-Path $PSScriptRoot "..\Dades\grups.csv"),
+    [string]$fitxer = (Join-Path $PSScriptRoot "..\grups.csv"),
     [Parameter(Mandatory=$false)]
     [string]$ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
 )
