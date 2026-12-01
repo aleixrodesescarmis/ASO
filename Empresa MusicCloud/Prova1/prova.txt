@@ -1,3 +1,0 @@
-Prova de compartir carpeta amb servidor.
-
-Ha funcionat.
