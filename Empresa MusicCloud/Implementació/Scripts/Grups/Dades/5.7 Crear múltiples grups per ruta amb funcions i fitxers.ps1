@@ -50,7 +50,7 @@ function Crear-Grup {
     )
 
     try {
-        $grup = New-ADGroup -Name $nomGrup -Path $ruta -GroupScope Global -GroupCategory Distribution -ErrorAction Stop
+        $grup = New-ADGroup -Name $nomGrup -Path $ruta -GroupScope Global -GroupCategory Security -ErrorAction Stop
         return $true
     }
     catch {
