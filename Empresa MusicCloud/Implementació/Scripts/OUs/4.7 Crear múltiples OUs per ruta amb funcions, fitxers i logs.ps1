@@ -91,8 +91,11 @@ function Crear-OU {
         New-ADOrganizationalUnit -Name $nomOU -Path $ruta -ErrorAction Stop
     }
     catch {
+        Registrar-Log "ERR" "$_"
         return
     }
+
+    Registrar-Log "INFO" "UO $nomOU creada a $ruta"
 }
 
 function Crear-OU-Si-No-Existeix {
