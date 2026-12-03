@@ -140,9 +140,9 @@ function Comprovar-Fitxer {
     }
 }
 
-Registrar-Log "INFO" "Execució de l'script"
-
 Preparar-Logs
+
+Registrar-Log "INFO" "Execució de l'script"
 
 Comprovar-Fitxer
 
