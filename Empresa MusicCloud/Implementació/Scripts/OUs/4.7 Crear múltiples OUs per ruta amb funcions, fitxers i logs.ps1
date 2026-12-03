@@ -111,6 +111,10 @@ function Crear-OU-Si-No-Existeix {
     if (-not $OU) {
         Crear-OU -nomOU $nomOU -ruta $ruta
     }
+
+    else {
+        Registrar-Log "INFO" "La UO $nomOU ja existeix"
+    }
 }
 
 function Crear-OUs-Secundaries {
