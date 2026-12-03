@@ -1,9 +1,11 @@
 param(
     [Parameter(Mandatory=$false)]
-    [string]$fitxer = (Join-Path $PSScriptRoot "..\ous.csv"),
-    [Parameter(Mandatory=$false)]
-    [string]$ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
+    [string]$fitxer = (Join-Path $PSScriptRoot "Dades\ous.csv")
 )
+
+$ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
+
+$logs = Join-Path $PSScriptRoot "logs"
 
 Import-Module ActiveDirectory
 
