@@ -130,6 +130,8 @@ function Crear-OUs-Secundaries {
     }
 }
 
+Registrar-Log "INFO" "Execució de l'script"
+
 Preparar-Logs
 
 if (-not (Test-Path $fitxer)) {
@@ -139,3 +141,5 @@ if (-not (Test-Path $fitxer)) {
 $nomsOU = Import-Csv $fitxer
 
 Crear-OUs-Secundaries -nomsOU $nomsOU
+
+Registrar-Log "INFO" "Final de l'script"
