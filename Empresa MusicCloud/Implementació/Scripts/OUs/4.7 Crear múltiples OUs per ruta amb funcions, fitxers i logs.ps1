@@ -134,6 +134,9 @@ function Crear-OUs-Secundaries {
         if (Comprovar-Ruta -ruta $rutaOU) {
             Crear-OU-Si-No-Existeix -nomOU $nomOU.Nom -ruta $rutaOU
         }
+        else {
+            Registrar-Log "WARN" "No existeix la ruta $rutaOU. No s'ha creat la UO $($nomOU.Nom)"
+        }
     }
 }
 
