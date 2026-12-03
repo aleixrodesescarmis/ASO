@@ -32,6 +32,21 @@ function Preparar-Logs {
     }
 }
 
+function Registrar-Log {
+    param(
+        [string]$nivell,
+        [string]$missatge
+    )
+
+    $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+
+    switch ($nivell) {
+        "INFO" { Write-Information "$data [INFO] $missatge" 6>> $fitxer_log }
+        "WARN" { Write-Warning "$data [WARN] $missatge" 3>> $fitxer_warn }
+        "ERR" { Write-Error "$data [ERR] $missatge" 2>> $fitxer_err }
+    }
+}
+
 function Comprovar-Ruta {
     param(
         [Parameter(Mandatory=$true)]
