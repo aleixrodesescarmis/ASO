@@ -7,7 +7,30 @@ $ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
 
 $logs = Join-Path $PSScriptRoot "logs"
 
+$fitxer_log = Join-Path $logs "registre_ous.log"
+$fitxer_warn = Join-Path $logs "avisos_ous.warn"
+$fitxer_err = Join-Path $logs "errors_ous.err"
+
 Import-Module ActiveDirectory
+
+function Preparar-Logs {
+
+    if (-not (Test-Path $logs)) {
+        New-Item -ItemType Directory -Path $logs | Out-Null
+    }
+
+    if (-not (Test-Path $fitxer_log)) {
+        New-Item -ItemType File -Path $fitxer_log | Out-Null
+    }
+
+    if (-not (Test-Path $fitxer_warn)) {
+        New-Item -ItemType File -Path $fitxer_warn | Out-Null
+    }
+
+    if (-not (Test-Path $fitxer_err)) {
+        New-Item -ItemType File -Path $fitxer_err | Out-Null
+    }
+}
 
 function Comprovar-Ruta {
     param(
@@ -91,6 +114,8 @@ function Crear-OUs-Secundaries {
         }
     }
 }
+
+Preparar-Logs
 
 if (-not (Test-Path $fitxer)) {
     exit
