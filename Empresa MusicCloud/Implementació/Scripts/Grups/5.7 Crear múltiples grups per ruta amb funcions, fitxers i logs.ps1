@@ -13,6 +13,25 @@ $fitxer_err = Join-Path $logs "errors_grups.err"
 
 Import-Module ActiveDirectory
 
+function Preparar-Logs {
+
+    if (-not (Test-Path $logs)) {
+        New-Item -ItemType Directory -Path $logs | Out-Null
+    }
+
+    if (-not (Test-Path $fitxer_log)) {
+        New-Item -ItemType File -Path $fitxer_log | Out-Null
+    }
+
+    if (-not (Test-Path $fitxer_warn)) {
+        New-Item -ItemType File -Path $fitxer_warn | Out-Null
+    }
+
+    if (-not (Test-Path $fitxer_err)) {
+        New-Item -ItemType File -Path $fitxer_err | Out-Null
+    }
+}
+
 function Comprovar-Ruta {
     param(
         [Parameter(Mandatory=$true)]
