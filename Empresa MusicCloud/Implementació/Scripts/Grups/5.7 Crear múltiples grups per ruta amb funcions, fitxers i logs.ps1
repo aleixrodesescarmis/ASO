@@ -134,6 +134,10 @@ function Crear-Grups-Secundaris {
     }
 }
 
+Preparar-Logs
+
+Registrar-Log "INFO" "Execució de l'script"
+
 if (-not (Test-Path $fitxer)) {
     exit
 }
@@ -141,3 +145,5 @@ if (-not (Test-Path $fitxer)) {
 $nomsGrup = Import-Csv $fitxer
 
 Crear-Grups-Secundaris -nomsGrup $nomsGrup
+
+Registrar-Log "INFO" "Final de l'script"
