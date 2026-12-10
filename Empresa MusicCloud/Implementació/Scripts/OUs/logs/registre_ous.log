@@ -25,3 +25,30 @@
 2026-12-10 15:48:23 [INFO] UO OU_Software creada a OU=MusicCloud,DC=musiccloud,DC=local
 2026-12-10 15:48:24 [INFO] UO OU_Comptes_Servei creada a OU=OU_Software,OU=MusicCloud,DC=musiccloud,DC=local
 2026-12-10 15:48:24 [INFO] Final de l'script
+2026-12-10 16:11:32 [INFO] Execució de l'script
+2026-12-10 16:11:32 [INFO] La UO OU_Usuaris ja existeix
+2026-12-10 16:11:32 [INFO] La UO OU_Direccio ja existeix
+2026-12-10 16:11:32 [INFO] La UO OU_Administracio ja existeix
+2026-12-10 16:11:32 [INFO] La UO OU_Suport_Tecnic ja existeix
+2026-12-10 16:11:32 [INFO] La UO OU_Produccio_Musical ja existeix
+2026-12-10 16:11:32 [INFO] La UO OU_Informatica ja existeix
+2026-12-10 16:11:32 [INFO] La UO OU_Externs ja existeix
+2026-12-10 16:11:32 [INFO] La UO OU_Grups ja existeix
+2026-12-10 16:11:33 [INFO] La UO OU_Departaments ja existeix
+2026-12-10 16:11:33 [INFO] La UO OU_Responsables ja existeix
+2026-12-10 16:11:33 [INFO] La UO OU_Projectes ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Equips ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Impressores ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Sobretaula ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Portatils ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Mobils ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Servidors ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Xarxa ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Routers ja existeix
+2026-12-10 16:11:34 [INFO] La UO OU_Switches ja existeix
+2026-12-10 16:11:35 [INFO] La UO OU_Firewalls ja existeix
+2026-12-10 16:11:35 [INFO] La UO OU_NAS ja existeix
+2026-12-10 16:11:35 [INFO] La UO OU_SAI ja existeix
+2026-12-10 16:11:35 [INFO] La UO OU_Software ja existeix
+2026-12-10 16:11:35 [INFO] La UO OU_Comptes_Servei ja existeix
+2026-12-10 16:11:35 [INFO] Final de l'script
