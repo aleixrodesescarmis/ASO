@@ -1,0 +1,8 @@
+2026-12-10 16:07:39 [INFO] Execució de l'script
+2026-12-10 16:07:39 [INFO] Grup GG_Direccio creat a OU=OU_Departaments,OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 16:07:39 [INFO] Grup GG_Administracio creat a OU=OU_Departaments,OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 16:07:39 [INFO] Grup GG_Suport_Tecnic creat a OU=OU_Departaments,OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 16:07:40 [INFO] Grup GG_Produccio_Musical creat a OU=OU_Departaments,OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 16:07:40 [INFO] Grup GG_Informatica creat a OU=OU_Departaments,OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 16:07:40 [INFO] Grup GR_Administradors_Sistema creat a OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 16:07:40 [INFO] Final de l'script
