@@ -1,0 +1,27 @@
+2026-12-10 15:48:17 [INFO] Execució de l'script
+2026-12-10 15:48:18 [INFO] UO OU_Usuaris creada a OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:18 [INFO] UO OU_Direccio creada a OU=OU_Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:18 [INFO] UO OU_Administracio creada a OU=OU_Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:19 [INFO] UO OU_Suport_Tecnic creada a OU=OU_Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:19 [INFO] UO OU_Produccio_Musical creada a OU=OU_Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:19 [INFO] UO OU_Informatica creada a OU=OU_Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:19 [INFO] UO OU_Externs creada a OU=OU_Usuaris,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:19 [INFO] UO OU_Grups creada a OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:20 [INFO] UO OU_Departaments creada a OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:20 [INFO] UO OU_Responsables creada a OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:20 [INFO] UO OU_Projectes creada a OU=OU_Grups,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:20 [INFO] UO OU_Equips creada a OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:21 [INFO] UO OU_Impressores creada a OU=OU_Equips,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:21 [INFO] UO OU_Sobretaula creada a OU=OU_Equips,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:22 [INFO] UO OU_Portatils creada a OU=OU_Equips,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:22 [INFO] UO OU_Mobils creada a OU=OU_Equips,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:22 [INFO] UO OU_Servidors creada a OU=OU_Equips,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:22 [INFO] UO OU_Xarxa creada a OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:22 [INFO] UO OU_Routers creada a OU=OU_Xarxa,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:22 [INFO] UO OU_Switches creada a OU=OU_Xarxa,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:23 [INFO] UO OU_Firewalls creada a OU=OU_Xarxa,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:23 [INFO] UO OU_NAS creada a OU=OU_Xarxa,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:23 [INFO] UO OU_SAI creada a OU=OU_Xarxa,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:23 [INFO] UO OU_Software creada a OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:24 [INFO] UO OU_Comptes_Servei creada a OU=OU_Software,OU=MusicCloud,DC=musiccloud,DC=local
+2026-12-10 15:48:24 [INFO] Final de l'script
