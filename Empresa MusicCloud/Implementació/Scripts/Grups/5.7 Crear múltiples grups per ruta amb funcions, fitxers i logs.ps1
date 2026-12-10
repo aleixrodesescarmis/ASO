@@ -158,7 +158,7 @@ Registrar-Log "INFO" "Execució de l'script"
 
 Comprovar-Fitxer
 
-$nomsGrup = Import-Csv $fitxer
+$nomsGrup = Import-Csv $fitxer | Where-Object { $_.Nom -ne "" }
 
 Crear-Grups-Secundaris -nomsGrup $nomsGrup
 
