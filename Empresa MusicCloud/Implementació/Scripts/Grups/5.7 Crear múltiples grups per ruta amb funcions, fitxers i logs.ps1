@@ -90,12 +90,14 @@ function Crear-Grup {
     )
 
     try {
-        $grup = New-ADGroup -Name $nomGrup -Path $ruta -GroupScope Global -GroupCategory Security -ErrorAction Stop
-        return $true
+        New-ADGroup -Name $nomGrup -Path $ruta -GroupScope Global -GroupCategory Security -ErrorAction Stop
     }
     catch {
-        return $false
+        Registrar-Log "ERR" "$_"
+        return
     }
+
+    Registrar-Log "INFO" "Grup $nomGrup creat a $ruta"
 }
 
 function Crear-Grup-Si-No-Existeix {
