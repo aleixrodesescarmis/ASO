@@ -136,6 +136,9 @@ function Crear-Grups-Secundaris {
         if (Comprovar-Ruta -ruta $rutaGrup) {
             Crear-Grup-Si-No-Existeix -nomGrup $nomGrup.Nom -ruta $rutaGrup
         }
+        else {
+            Registrar-Log "WARN" "No existeix la ruta $rutaGrup. No s'ha creat el grup $($nomGrup.Nom)"
+        }
     }
 }
 
