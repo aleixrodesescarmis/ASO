@@ -156,7 +156,7 @@ Registrar-Log "INFO" "Execució de l'script"
 
 Comprovar-Fitxer
 
-$nomsOU = Import-Csv $fitxer
+$nomsOU = Import-Csv $fitxer | Where-Object { $_.Nom -ne "" }
 
 Crear-OUs-Secundaries -nomsOU $nomsOU
 
