@@ -134,13 +134,21 @@ function Crear-Grups-Secundaris {
     }
 }
 
+function Comprovar-Fitxer {
+    try {
+        Get-Item $fitxer -ErrorAction Stop | Out-Null
+    }
+    catch {
+        Registrar-Log "ERR" "$_"
+        exit
+    }
+}
+
 Preparar-Logs
 
 Registrar-Log "INFO" "Execució de l'script"
 
-if (-not (Test-Path $fitxer)) {
-    exit
-}
+Comprovar-Fitxer
 
 $nomsGrup = Import-Csv $fitxer
 
