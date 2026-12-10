@@ -114,6 +114,9 @@ function Crear-Grup-Si-No-Existeix {
     if (-not $grup) {
         Crear-Grup -nomGrup $nomGrup -ruta $ruta
     }
+    else {
+        Registrar-Log "INFO" "El grup $nomGrup ja existeix"
+    }
 }
 
 function Crear-Grups-Secundaris {
