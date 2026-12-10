@@ -1,9 +1,15 @@
 param(
     [Parameter(Mandatory=$false)]
-    [string]$fitxer = (Join-Path $PSScriptRoot "..\grups.csv"),
-    [Parameter(Mandatory=$false)]
-    [string]$ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
+    [string]$fitxer = (Join-Path $PSScriptRoot "Dades\grups.csv")
 )
+
+$ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
+
+$logs = Join-Path $PSScriptRoot "logs"
+
+$fitxer_log = Join-Path $logs "registre_grups.log"
+$fitxer_warn = Join-Path $logs "avisos_grups.warn"
+$fitxer_err = Join-Path $logs "errors_grups.err"
 
 Import-Module ActiveDirectory
 
