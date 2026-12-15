@@ -28,8 +28,14 @@ function Crear-Usuari {
 }
 
 function Afegir-Usuari-Grup {
-    param($usuari, $grup)
+    param(
+        [Parameter(Mandatory=$true)]
+        [string]$usuari,
 
+        [Parameter(Mandatory=$true)]
+        [string]$grup
+    )
+    
     Add-ADGroupMember -Identity $grup -Members $usuari
 }
 
