@@ -7,13 +7,21 @@ $ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
 
 Import-Module ActiveDirectory
 
+function Crear-Usuari {
+    param($nom, $cognom, $usuari, $contrasenya, $ruta)
+
+    $clau = ConvertTo-SecureString $contrasenya -AsPlainText -Force
+
+    New-ADUser -Name "$nom $cognom" -GivenName $nom -Surname $cognom -SamAccountName $usuari -UserPrincipalName "$usuari@musiccloud.local" -Path $ruta -AccountPassword $clau -ChangePasswordAtLogon $true -Enabled $true
+}
+
 $nomsUsuari = Import-Csv $fitxer
 
 foreach ($usuari in $nomsUsuari) {
 
     $rutaUsuari = $usuari.Ruta
 
-    New-ADUser -Name "$($usuari.Nom) $($usuari.Cognom)" -GivenName $usuari.Nom -Surname $usuari.Cognom -SamAccountName $usuari.Usuari -UserPrincipalName "$($usuari.Usuari)@musiccloud.local" -Path $rutaUsuari -AccountPassword $clau -ChangePasswordAtLogon $true -Enabled $true
+    Crear-Usuari -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
 
     if ($usuari.Grup) {
         Add-ADGroupMember -Identity $usuari.Grup -Members $usuari.Usuari
