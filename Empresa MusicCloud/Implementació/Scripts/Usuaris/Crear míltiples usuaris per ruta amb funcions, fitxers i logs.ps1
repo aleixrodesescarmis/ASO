@@ -27,6 +27,10 @@ function Crear-Usuari {
     New-ADUser -Name "$nom $cognom" -GivenName $nom -Surname $cognom -SamAccountName $usuari -UserPrincipalName "$usuari@musiccloud.local" -Path $ruta -AccountPassword $clau -ChangePasswordAtLogon $true -Enabled $true
 }
 
+function Afegir-Usuari-Grup {
+
+}
+
 $nomsUsuari = Import-Csv $fitxer
 
 foreach ($usuari in $nomsUsuari) {
