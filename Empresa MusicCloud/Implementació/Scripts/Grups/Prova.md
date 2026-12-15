@@ -12,3 +12,5 @@ He posat espais en el csv per a mirar que el filtre que he posat funcioni correc
 $nomsOU = Import-Csv $fitxer | Where-Object { $_.Nom -ne "" }
 
 L'script ha passat la prova correctament.
+
+Prova 4:
