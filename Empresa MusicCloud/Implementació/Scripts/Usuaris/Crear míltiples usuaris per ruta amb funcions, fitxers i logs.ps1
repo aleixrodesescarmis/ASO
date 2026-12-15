@@ -8,8 +8,11 @@ $ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
 Import-Module ActiveDirectory
 
 function Comprovar-Usuari {
-    param($usuari)
-
+    param(
+        [Parameter(Mandatory=$true)]
+        [string]$usuari
+    )
+    
     try {
         $objecte = Get-ADUser -Identity $usuari -ErrorAction Stop
         return $true
