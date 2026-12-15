@@ -28,7 +28,9 @@ function Crear-Usuari {
 }
 
 function Afegir-Usuari-Grup {
+    param($usuari, $grup)
 
+    Add-ADGroupMember -Identity $grup -Members $usuari
 }
 
 $nomsUsuari = Import-Csv $fitxer
