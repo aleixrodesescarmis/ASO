@@ -44,6 +44,6 @@ foreach ($usuari in $nomsUsuari) {
     }
 
     if ($usuari.Grup) {
-        Add-ADGroupMember -Identity $usuari.Grup -Members $usuari.Usuari
+        Afegir-Usuari-Grup -usuari $usuari.Usuari -grup $usuari.Grup
     }
 }
