@@ -7,6 +7,21 @@ $ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
 
 Import-Module ActiveDirectory
 
+function Comprovar-Ruta {
+    param(
+        [Parameter(Mandatory=$true)]
+        [string]$ruta
+    )
+
+    try {
+        $objecte = Get-ADObject -Identity $ruta -ErrorAction Stop
+        return $true
+    }
+    catch {
+        return $false
+    }
+}
+
 function Comprovar-Usuari {
     param(
         [Parameter(Mandatory=$true)]
@@ -65,7 +80,7 @@ function Crear-Usuari-Si-No-Existeix {
         [Parameter(Mandatory=$true)]
         [string]$ruta
     )
-    
+
     $existeix = Comprovar-Usuari -usuari $usuari
 
     if (-not $existeix) {
@@ -100,10 +115,12 @@ function Crear-Usuaris {
 
         $rutaUsuari = $usuari.Ruta
 
-        Crear-Usuari-Si-No-Existeix -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
+        if (Comprovar-Ruta -ruta $rutaUsuari) {
+            Crear-Usuari-Si-No-Existeix -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
 
-        if ($usuari.Grup) {
-            Afegir-Usuari-Grup -usuari $usuari.Usuari -grup $usuari.Grup
+            if ($usuari.Grup) {
+                Afegir-Usuari-Grup -usuari $usuari.Usuari -grup $usuari.Grup
+            }
         }
     }
 }
