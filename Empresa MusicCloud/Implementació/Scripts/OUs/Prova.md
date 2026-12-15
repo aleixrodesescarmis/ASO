@@ -14,3 +14,5 @@ $nomsOU = Import-Csv $fitxer | Where-Object { $_.Nom -ne "" }
 L'script ha passat la prova correctament.
 
 Prova 4:
+
+Que no trobi el fitxer .csv i comprovar que fa les coses bé, que para l'script i ho registra al log.
