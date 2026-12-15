@@ -7,6 +7,18 @@ $ruta = "OU=MusicCloud,DC=musiccloud,DC=local"
 
 Import-Module ActiveDirectory
 
+function Comprovar-Usuari {
+    param($usuari)
+
+    try {
+        $objecte = Get-ADUser -Identity $usuari -ErrorAction Stop
+        return $true
+    }
+    catch {
+        return $false
+    }
+}
+
 function Crear-Usuari {
     param($nom, $cognom, $usuari, $contrasenya, $ruta)
 
