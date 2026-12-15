@@ -12,7 +12,7 @@ function Comprovar-Usuari {
         [Parameter(Mandatory=$true)]
         [string]$usuari
     )
-    
+
     try {
         $objecte = Get-ADUser -Identity $usuari -ErrorAction Stop
         return $true
@@ -48,6 +48,16 @@ function Crear-Usuari {
     }
 }
 
+function Crear-Usuari-Si-No-Existeix {
+    param($nom, $cognom, $usuari, $contrasenya, $ruta)
+
+    $existeix = Comprovar-Usuari -usuari $usuari
+
+    if (-not $existeix) {
+        Crear-Usuari -nom $nom -cognom $cognom -usuari $usuari -contrasenya $contrasenya -ruta $ruta
+    }
+}
+
 function Afegir-Usuari-Grup {
     param(
         [Parameter(Mandatory=$true)]
@@ -71,9 +81,7 @@ foreach ($usuari in $nomsUsuari) {
 
     $rutaUsuari = $usuari.Ruta
 
-    if (-not (Comprovar-Usuari -usuari $usuari.Usuari)) {
-        Crear-Usuari -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
-    }
+    Crear-Usuari-Si-No-Existeix -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
 
     if ($usuari.Grup) {
         Afegir-Usuari-Grup -usuari $usuari.Usuari -grup $usuari.Grup
