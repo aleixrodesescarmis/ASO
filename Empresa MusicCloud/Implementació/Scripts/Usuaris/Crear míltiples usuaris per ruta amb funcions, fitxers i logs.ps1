@@ -49,8 +49,22 @@ function Crear-Usuari {
 }
 
 function Crear-Usuari-Si-No-Existeix {
-    param($nom, $cognom, $usuari, $contrasenya, $ruta)
+    param(
+        [Parameter(Mandatory=$true)]
+        [string]$nom,
 
+        [Parameter(Mandatory=$true)]
+        [string]$cognom,
+
+        [Parameter(Mandatory=$true)]
+        [string]$usuari,
+
+        [Parameter(Mandatory=$true)]
+        [string]$contrasenya,
+
+        [Parameter(Mandatory=$true)]
+        [string]$ruta
+    )
     $existeix = Comprovar-Usuari -usuari $usuari
 
     if (-not $existeix) {
