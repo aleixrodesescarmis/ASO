@@ -36,7 +36,12 @@ function Afegir-Usuari-Grup {
         [string]$grup
     )
     
-    Add-ADGroupMember -Identity $grup -Members $usuari
+    try {
+        Add-ADGroupMember -Identity $grup -Members $usuari -ErrorAction Stop
+    }
+    catch {
+        return
+    }
 }
 
 $nomsUsuari = Import-Csv $fitxer
