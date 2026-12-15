@@ -33,7 +33,9 @@ foreach ($usuari in $nomsUsuari) {
 
     $rutaUsuari = $usuari.Ruta
 
-    Crear-Usuari -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
+    if (-not (Comprovar-Usuari -usuari $usuari.Usuari)) {
+        Crear-Usuari -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
+    }
 
     if ($usuari.Grup) {
         Add-ADGroupMember -Identity $usuari.Grup -Members $usuari.Usuari
