@@ -20,8 +20,23 @@ function Comprovar-Usuari {
 }
 
 function Crear-Usuari {
-    param($nom, $cognom, $usuari, $contrasenya, $ruta)
+    param(
+        [Parameter(Mandatory=$true)]
+        [string]$nom,
 
+        [Parameter(Mandatory=$true)]
+        [string]$cognom,
+
+        [Parameter(Mandatory=$true)]
+        [string]$usuari,
+
+        [Parameter(Mandatory=$true)]
+        [string]$contrasenya,
+
+        [Parameter(Mandatory=$true)]
+        [string]$ruta
+    )
+    
     $clau = ConvertTo-SecureString $contrasenya -AsPlainText -Force
 
     New-ADUser -Name "$nom $cognom" -GivenName $nom -Surname $cognom -SamAccountName $usuari -UserPrincipalName "$usuari@musiccloud.local" -Path $ruta -AccountPassword $clau -ChangePasswordAtLogon $true -Enabled $true
