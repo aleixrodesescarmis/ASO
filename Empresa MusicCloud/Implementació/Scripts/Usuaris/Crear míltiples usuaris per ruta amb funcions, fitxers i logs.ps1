@@ -65,6 +65,7 @@ function Crear-Usuari-Si-No-Existeix {
         [Parameter(Mandatory=$true)]
         [string]$ruta
     )
+    
     $existeix = Comprovar-Usuari -usuari $usuari
 
     if (-not $existeix) {
@@ -89,15 +90,21 @@ function Afegir-Usuari-Grup {
     }
 }
 
-$nomsUsuari = Import-Csv $fitxer
+function Crear-Usuaris {
+    param($nomsUsuari)
 
-foreach ($usuari in $nomsUsuari) {
+    foreach ($usuari in $nomsUsuari) {
 
-    $rutaUsuari = $usuari.Ruta
+        $rutaUsuari = $usuari.Ruta
 
-    Crear-Usuari-Si-No-Existeix -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
+        Crear-Usuari-Si-No-Existeix -nom $usuari.Nom -cognom $usuari.Cognom -usuari $usuari.Usuari -contrasenya $usuari.Contrasenya -ruta $rutaUsuari
 
-    if ($usuari.Grup) {
-        Afegir-Usuari-Grup -usuari $usuari.Usuari -grup $usuari.Grup
+        if ($usuari.Grup) {
+            Afegir-Usuari-Grup -usuari $usuari.Usuari -grup $usuari.Grup
+        }
     }
 }
+
+$nomsUsuari = Import-Csv $fitxer
+
+Crear-Usuaris -nomsUsuari $nomsUsuari
