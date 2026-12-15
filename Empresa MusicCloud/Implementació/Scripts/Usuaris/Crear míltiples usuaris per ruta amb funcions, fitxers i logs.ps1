@@ -91,7 +91,10 @@ function Afegir-Usuari-Grup {
 }
 
 function Crear-Usuaris {
-    param($nomsUsuari)
+    param(
+        [Parameter(Mandatory=$true)]
+        [object[]]$nomsUsuari
+    )
 
     foreach ($usuari in $nomsUsuari) {
 
