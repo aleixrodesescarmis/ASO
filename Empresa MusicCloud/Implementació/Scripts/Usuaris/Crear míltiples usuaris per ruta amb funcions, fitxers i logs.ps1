@@ -37,7 +37,12 @@ function Crear-Usuari {
         [string]$ruta
     )
 
-    New-ADUser -Name "$nom $cognom" -GivenName $nom -Surname $cognom -SamAccountName $usuari -UserPrincipalName "$usuari@musiccloud.local" -Path $ruta -AccountPassword (ConvertTo-SecureString $contrasenya -AsPlainText -Force) -ChangePasswordAtLogon $true -Enabled $true
+    try {
+        New-ADUser -Name "$nom $cognom" -GivenName $nom -Surname $cognom -SamAccountName $usuari -UserPrincipalName "$usuari@musiccloud.local" -Path $ruta -AccountPassword (ConvertTo-SecureString $contrasenya -AsPlainText -Force) -ChangePasswordAtLogon $true -Enabled $true -ErrorAction Stop
+    }
+    catch {
+        return
+    }
 }
 
 function Afegir-Usuari-Grup {
