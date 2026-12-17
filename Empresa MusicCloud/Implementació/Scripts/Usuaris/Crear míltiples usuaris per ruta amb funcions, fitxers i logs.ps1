@@ -18,6 +18,10 @@ function Preparar-Logs {
         New-Item -ItemType Directory -Path $logs | Out-Null
     }
 
+    if (-not (Test-Path $fitxer_log)) {
+        New-Item -ItemType File -Path $fitxer_log | Out-Null
+    }
+
 }
 
 function Comprovar-Ruta {
