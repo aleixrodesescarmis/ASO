@@ -125,6 +125,17 @@ function Crear-Usuaris {
     }
 }
 
+function Comprovar-Fitxer {
+    try {
+        Get-Item $fitxer -ErrorAction Stop | Out-Null
+    }
+    catch {
+        exit
+    }
+}
+
+Comprovar-Fitxer
+
 $nomsUsuari = Import-Csv $fitxer
 
 Crear-Usuaris -nomsUsuari $nomsUsuari
