@@ -24,3 +24,7 @@ Line |
  150 |          Registrar-Log "ERR" "$_"
      |          ~~~~~~~~~~~~~~~~~~~~~~~~
      | 2026-12-17 15:57:52 [ERR] No se encuentra la ruta de acceso 'Z:\Empresa MusicCloud\Implementació\Scripts\Grups\Dades\grups.csv' porque no existe.
+
+Prova 5:
+
+Executar l'script amb el domini pero no la UO principal, la de MusicCloud
