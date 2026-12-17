@@ -21,6 +21,10 @@ function Preparar-Logs {
     if (-not (Test-Path $fitxer_log)) {
         New-Item -ItemType File -Path $fitxer_log | Out-Null
     }
+    
+    if (-not (Test-Path $fitxer_warn)) {
+        New-Item -ItemType File -Path $fitxer_warn | Out-Null
+    }
 
 }
 
