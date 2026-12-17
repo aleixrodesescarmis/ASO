@@ -16,3 +16,11 @@ L'script ha passat la prova correctament.
 Prova 4:
 
 Que no trobi el fitxer .csv i comprovar que fa les coses bé, que para l'script i ho registra al log.
+
+He canviat el nom del .csv perquè no ho trobi i en executar-ho s'ha cancel·lat i ha sortit l'error al log:
+
+Registrar-Log: Z:\Empresa MusicCloud\Implementació\Scripts\Grups\Crear múltiples grups per ruta amb funcions, fitxers i logs.ps1:150:9
+Line |
+ 150 |          Registrar-Log "ERR" "$_"
+     |          ~~~~~~~~~~~~~~~~~~~~~~~~
+     | 2026-12-17 15:57:52 [ERR] No se encuentra la ruta de acceso 'Z:\Empresa MusicCloud\Implementació\Scripts\Grups\Dades\grups.csv' porque no existe.
