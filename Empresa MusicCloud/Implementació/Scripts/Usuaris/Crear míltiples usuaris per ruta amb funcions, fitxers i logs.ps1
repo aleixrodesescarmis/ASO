@@ -151,6 +151,7 @@ function Afegir-Usuari-Grup {
 
     try {
         Add-ADGroupMember -Identity $grup -Members $usuari -ErrorAction Stop
+        Registrar-Log -missatge "Usuari afegit al grup: $usuari ($grup)" -tipus "INFO"
     }
     catch {
         Registrar-Log -missatge "Error en afegir l'usuari $usuari al grup ($grup): $($_.Exception.Message)" -tipus "ERR"
