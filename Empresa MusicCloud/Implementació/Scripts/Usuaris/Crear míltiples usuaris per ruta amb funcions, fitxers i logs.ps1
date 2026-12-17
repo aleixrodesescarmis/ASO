@@ -14,7 +14,9 @@ $fitxer_err = Join-Path $logs "errors_usuaris.err"
 Import-Module ActiveDirectory
 
 function Preparar-Logs {
-
+    if (-not (Test-Path $logs)) {
+        New-Item -ItemType Directory -Path $logs | Out-Null
+    }
 
 }
 
