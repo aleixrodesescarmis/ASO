@@ -16,3 +16,10 @@ L'script ha passat la prova correctament.
 Prova 4:
 
 Que no trobi el fitxer .csv i comprovar que fa les coses bé, que para l'script i ho registra al log.
+
+He canviat el nom del .csv perquè no ho trobi i en executar-ho s'ha cancel·lat i ha sortit l'error al log:
+
+Line |
+ 148 |          Registrar-Log "ERR" "$_"
+     |          ~~~~~~~~~~~~~~~~~~~~~~~~
+     | 2026-12-17 15:52:00 [ERR] No se encuentra la ruta de acceso 'Z:\Empresa MusicCloud\Implementació\Scripts\OUs\Dades\ous.csv' porque no existe.

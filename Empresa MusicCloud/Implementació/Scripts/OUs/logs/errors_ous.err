@@ -1,0 +1,6 @@
+Registrar-Log: Z:\Empresa MusicCloud\Implementació\Scripts\OUs\Crear múltiples OUs per ruta amb funcions, fitxers i logs.ps1:148:9
+Line |
+ 148 |          Registrar-Log "ERR" "$_"
+     |          ~~~~~~~~~~~~~~~~~~~~~~~~
+     | 2026-12-17 15:52:00 [ERR] No se encuentra la ruta de acceso 'Z:\Empresa MusicCloud\Implementació\Scripts\OUs\Dades\ous.csv' porque no existe.
+
