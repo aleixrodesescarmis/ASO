@@ -170,6 +170,9 @@ function Crear-Usuaris {
                 Afegir-Usuari-Grup -usuari $usuari.Usuari -grup $usuari.Grup
             }
         }
+        else {
+            Registrar-Log -missatge "La ruta no existeix per a l'usuari $($usuari.Usuari): $rutaUsuari" -tipus "ERR"
+        }
     }
 }
 
