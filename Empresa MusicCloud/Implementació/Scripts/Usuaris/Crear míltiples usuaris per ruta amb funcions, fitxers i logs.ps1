@@ -37,6 +37,16 @@ function Registrar-Log {
 
     $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
     $linia = "[$data] [$tipus] $missatge"
+
+        if ($tipus -eq "INFO") {
+        Add-Content -Path $fitxer_log -Value $linia
+    }
+    elseif ($tipus -eq "WARN") {
+        Add-Content -Path $fitxer_warn -Value $linia
+    }
+    elseif ($tipus -eq "ERR") {
+        Write-Error $linia 2>> $fitxer_err
+    }
 }
 
 function Comprovar-Ruta {
