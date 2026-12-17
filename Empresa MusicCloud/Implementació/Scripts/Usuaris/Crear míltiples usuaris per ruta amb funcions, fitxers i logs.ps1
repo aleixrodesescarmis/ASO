@@ -33,12 +33,18 @@ function Preparar-Logs {
 }
 
 function Registrar-Log {
-    param($missatge, $tipus)
+    param(
+        [Parameter(Mandatory=$true)]
+        [string]$missatge,
+
+        [Parameter(Mandatory=$true)]
+        [string]$tipus
+    )
 
     $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
     $linia = "[$data] [$tipus] $missatge"
 
-        if ($tipus -eq "INFO") {
+    if ($tipus -eq "INFO") {
         Add-Content -Path $fitxer_log -Value $linia
     }
     elseif ($tipus -eq "WARN") {
