@@ -26,6 +26,9 @@ function Preparar-Logs {
         New-Item -ItemType File -Path $fitxer_warn | Out-Null
     }
 
+    if (-not (Test-Path $fitxer_err)) {
+        New-Item -ItemType File -Path $fitxer_err | Out-Null
+    }
 }
 
 function Comprovar-Ruta {
