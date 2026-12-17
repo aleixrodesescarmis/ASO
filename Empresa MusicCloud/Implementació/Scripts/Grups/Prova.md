@@ -28,3 +28,5 @@ Line |
 Prova 5:
 
 Executar l'script amb el domini pero no la UO principal, la de MusicCloud
+
+He executat l'script i s'ha registrat als logs que no s'ha creat, ja que no existia la ruta.
