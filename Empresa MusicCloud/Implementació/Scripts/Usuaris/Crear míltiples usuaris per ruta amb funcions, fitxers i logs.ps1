@@ -191,3 +191,5 @@ Comprovar-Fitxer
 $nomsUsuari = Import-Csv $fitxer
 
 Crear-Usuaris -nomsUsuari $nomsUsuari
+
+Registrar-Log -missatge "Final de l'script" -tipus "INFO"
