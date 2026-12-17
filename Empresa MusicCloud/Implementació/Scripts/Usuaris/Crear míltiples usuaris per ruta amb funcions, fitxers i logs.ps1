@@ -134,6 +134,9 @@ function Crear-Usuari-Si-No-Existeix {
     if (-not $existeix) {
         Crear-Usuari -nom $nom -cognom $cognom -usuari $usuari -contrasenya $contrasenya -ruta $ruta
     }
+    else {
+        Registrar-Log -missatge "L'usuari ja existeix: $usuari" -tipus "WARN"
+    }
 }
 
 function Afegir-Usuari-Grup {
