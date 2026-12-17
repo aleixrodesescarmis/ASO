@@ -107,7 +107,7 @@ function Crear-Usuari {
         New-ADUser -Name "$nom $cognom" -GivenName $nom -Surname $cognom -SamAccountName $usuari -UserPrincipalName "$usuari@musiccloud.local" -Path $ruta -AccountPassword (ConvertTo-SecureString $contrasenya -AsPlainText -Force) -ChangePasswordAtLogon $true -Enabled $true -ErrorAction Stop
     }
     catch {
-        return
+        Registrar-Log -missatge "Error en crear l'usuari $usuari ($ruta): $($_.Exception.Message)" -tipus "ERR"
     }
 }
 
