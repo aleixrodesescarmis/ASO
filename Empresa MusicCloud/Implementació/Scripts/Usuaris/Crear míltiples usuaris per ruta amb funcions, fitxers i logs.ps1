@@ -178,6 +178,7 @@ function Comprovar-Fitxer {
         Get-Item $fitxer -ErrorAction Stop | Out-Null
     }
     catch {
+        Registrar-Log -missatge "No s'ha trobat el fitxer: $fitxer" -tipus "ERR"
         exit
     }
 }
