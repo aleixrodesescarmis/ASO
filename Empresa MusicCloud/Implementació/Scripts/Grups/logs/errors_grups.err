@@ -1,6 +1,0 @@
-Registrar-Log: Z:\Empresa MusicCloud\Implementació\Scripts\Grups\Crear múltiples grups per ruta amb funcions, fitxers i logs.ps1:150:9
-Line |
- 150 |          Registrar-Log "ERR" "$_"
-     |          ~~~~~~~~~~~~~~~~~~~~~~~~
-     | 2026-12-17 15:57:52 [ERR] No se encuentra la ruta de acceso 'Z:\Empresa MusicCloud\Implementació\Scripts\Grups\Dades\grups.csv' porque no existe.
-
