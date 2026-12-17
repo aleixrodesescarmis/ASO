@@ -13,6 +13,11 @@ $fitxer_err = Join-Path $logs "errors_usuaris.err"
 
 Import-Module ActiveDirectory
 
+function Preparar-Logs {
+
+
+}
+
 function Comprovar-Ruta {
     param(
         [Parameter(Mandatory=$true)]
@@ -139,6 +144,8 @@ function Comprovar-Fitxer {
         exit
     }
 }
+
+Preparar-Logs
 
 Comprovar-Fitxer
 
