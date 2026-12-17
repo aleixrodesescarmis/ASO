@@ -184,6 +184,8 @@ function Comprovar-Fitxer {
 
 Preparar-Logs
 
+Registrar-Log -missatge "Execució de l'script" -tipus "INFO"
+
 Comprovar-Fitxer
 
 $nomsUsuari = Import-Csv $fitxer
